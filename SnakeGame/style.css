@@ -1,0 +1,116 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #0c0c0c;
+    color: white;
+    font-family: sans-serif;
+}
+:root{
+   --bg-primary-color: #0c0c0c;
+   --bg-fill-color: #fdfdfc;
+   --bg-food-color: #ff0000;
+
+   --text-primary-color: #f0f0f0;
+
+   --space-xs:4px;
+   --space-sm:8px;
+   --space-md:16px;    
+   --space-lg:24px;
+   --space-xl:32px;
+   --space-2xl:40px;
+
+   --border-primary-color: #333333;
+
+   --border-radius-sm: 4px;
+   --border-radius-md: 8px;
+   --border-radius-lg: 12px;
+}
+html, body{
+    width: 100%;
+    height: 100%;
+}
+section{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.infos{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    padding: var(--space-md);
+}
+
+.bord{
+    width: 100%;   /* IMPORTANT */
+    height: 100%;  /* IMPORTANT */
+
+    display: grid;
+    grid-template-columns: repeat(50, 1fr);
+    grid-template-rows: repeat(50, 1fr);
+
+    border: 2px solid var(--border-primary-color);
+}
+.btn{
+
+    padding: var(--space-md) var(--space-lg);
+    border-radius: var(--border-radius-md);
+    border: 1px solid var(--border-primary-color);
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn:hover{
+  transform: scale(1.1);
+}
+
+.block{
+    border: 1px solid var(--border-primary-color);
+}
+
+.fill{
+    background:var(--bg-fill-color);
+}
+
+.food{
+    background: var(--bg-food-color);
+}
+
+.modal{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: rgba(0,0,0,0.7);
+}
+
+.game-over{
+    display: none;
+}
+
+.start-game,
+.game-over{
+    background: #1a1a1a;
+    padding: 30px;
+    text-align: center;
+}
+
+.start-game h1,
+.game-over h1{
+    margin-bottom: var(--space-lg);
+}
